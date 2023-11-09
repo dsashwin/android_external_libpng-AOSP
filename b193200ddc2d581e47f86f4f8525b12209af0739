@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64cc139c_14538d7e",
+        "filename": "BUILD",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1872231
+      },
+      "writtenOn": "2023-11-09T19:40:01Z",
+      "side": 1,
+      "message": "nit: from [bazel doc](https://bazel.build/reference/be/c-cpp#cc_library) -\n\n\u003e This is the strongly preferred location for declaring header files that describe the interface for the library. These headers will be made available for inclusion by sources in this rule or in dependent rules. Headers not meant to be included by a client of this library should be listed in the `srcs` attribute instead, **even if they are included by a published header**. See \"[Header inclusion checking](https://bazel.build/reference/be/c-cpp#hdrs)\" for a more detailed description.\n\nSo maybe certain headers can be moved into the `srcs` (e.g. `pngstruct.h`)?",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 30,
+        "endChar": 6
+      },
+      "revId": "b193200ddc2d581e47f86f4f8525b12209af0739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
