@@ -16,6 +16,24 @@
       "message": "@dshi@google.com is it really necessary to set this in every TEST_MAPPING file that wants to run a test?  That seems like it\u0027s conflating test configuration with test selection.",
       "revId": "f97c21e50c59f53be7afad468b5eba4162fab876",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8027fdbd_d0eaea9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1088076
+      },
+      "writtenOn": "2024-07-16T22:22:39Z",
+      "side": 1,
+      "message": "I think it makes sense to have this as a default option in Test Mapping presubmit. We use similar global option to enforce timeout anyway.\n\nI will upload a GCL change, @jdesprez@google.com FYI",
+      "parentUuid": "4ca96e04_69d05224",
+      "revId": "f97c21e50c59f53be7afad468b5eba4162fab876",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
