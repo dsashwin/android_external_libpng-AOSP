@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "828dba8e_6bbf0df9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-02T16:34:03Z",
+      "side": 1,
+      "message": "\"looks sad to me, approved\" isn\u0027t an option...",
+      "revId": "93dde8ce5a814bbea655960cd9eac479281e9289",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
